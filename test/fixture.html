@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>How we test article extraction</title>
+  <meta name="author" content="Test Author">
+</head>
+<body>
+  <nav><a href="/">Home</a> <a href="/pricing">NAVIGATION-LINK</a></nav>
+  <article>
+    <h1>How we test article extraction</h1>
+    <p>This page is a fixture that stands in for a real article, so the tests never touch the network. It has enough ordinary prose for an extractor to recognise it as the main content.</p>
+    <p>A second paragraph carries a marker sentence: the quick brown fox jumps over the lazy dog. It also mentions a café, so a decoding mistake would show up in the text.</p>
+    <p>The third paragraph exists to give the page some weight. Extractors score blocks by the amount of text and punctuation, and very short pages are often rejected.</p>
+  </article>
+  <footer>Copyright footer</footer>
+</body>
+</html>
