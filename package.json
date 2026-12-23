@@ -1,0 +1,8 @@
+{
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@mozilla/readability": "0.6.0",
+    "jsdom": "31.3.0"
+  }
+}
